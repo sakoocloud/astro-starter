@@ -1,0 +1,7 @@
+.DS_Store
+.env
+.env.*
+sakoocloud.json
+node_modules/
+.astro/
+dist/
